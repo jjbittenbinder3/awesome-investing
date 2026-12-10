@@ -196,6 +196,7 @@
 -   [Find My Moat](https://findmymoat.com/) - Investing Tools Directory
 -   [CalcFi](https://calcfi.app/) - 312+ free financial calculators (compound interest, FIRE number, retirement, investment returns, tax brackets). No signup, no ads.
 -   [FinancialData.Net](https://financialdata.net/) - Financial datasets (stock market data, financial statements, sustainability data, and more).
+-   [TickerTerminal](https://tickerterminal.com/) - Free browser-based stock terminal: screener and heat map, strategy backtester, Wall Street analyst track records vs. the S&P 500, Congress stock trades and dividend history. Most tools need no account.
 
 ---
 
